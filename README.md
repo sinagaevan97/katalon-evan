@@ -102,6 +102,25 @@ Sumber data:
 2. Jalankan suite per fitur sesuai kebutuhan.
 3. Untuk regresi utama, jalankan `Test Suites/TS_Regression`.
 
+## SIT Report Otomatis
+
+Setiap test case selesai dijalankan, project akan otomatis membuat SIT report pada folder report run aktif:
+
+- `Reports/<timestamp>/<suite>/<timestamp>/SIT/SIT_Report.csv`
+- `Reports/<timestamp>/<suite>/<timestamp>/SIT/SIT_Report.md`
+- `Reports/<timestamp>/<suite>/<timestamp>/SIT/SIT_Summary.md`
+
+Isi laporan per test case mencakup:
+
+- waktu eksekusi
+- nama test suite
+- ID test case
+- status test
+- durasi eksekusi
+- message/error hasil eksekusi
+
+File `SIT_Report.csv` disiapkan agar mudah di-copy ke Google Spreadsheet SIT.
+
 ## SIT Spreadsheet
 
 Tambahkan link Google Spreadsheet SIT yang sudah disediakan di bagian ini:
