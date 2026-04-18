@@ -123,9 +123,10 @@ File `SIT_Report.csv` disiapkan agar mudah di-copy ke Google Spreadsheet SIT.
 
 ## SIT Spreadsheet
 
-Tambahkan link Google Spreadsheet SIT yang sudah disediakan di bagian ini:
+- Google Spreadsheet SIT:
+  [SIT Report Spreadsheet](https://docs.google.com/spreadsheets/d/1WpOkIVpY8mKGq78zX8r4_7jWyl-eBopVCcbHd5lLV9g/edit?usp=sharing)
 
-- `TODO: paste link spreadsheet SIT di sini`
+Link ini juga sudah dicantumkan otomatis di file `SIT_Report.md` dan `SIT_Summary.md` setiap selesai execution.
 
 ## Catatan
 

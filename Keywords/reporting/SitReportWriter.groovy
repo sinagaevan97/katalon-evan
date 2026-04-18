@@ -4,6 +4,7 @@ import java.nio.charset.StandardCharsets
 import java.text.SimpleDateFormat
 
 class SitReportWriter {
+    private static final String SIT_SPREADSHEET_URL = 'https://docs.google.com/spreadsheets/d/1WpOkIVpY8mKGq78zX8r4_7jWyl-eBopVCcbHd5lLV9g/edit?usp=sharing'
     private static final String CSV_HEADER = 'Executed At,Suite Name,Test Case ID,Status,Duration (ms),Message'
 
     static void appendCaseResult(String reportFolder,
@@ -65,6 +66,7 @@ class SitReportWriter {
 - Passed: ${passed}
 - Failed: ${failed}
 - Error: ${error}
+- SIT Spreadsheet: ${SIT_SPREADSHEET_URL}
 
 Refer to `SIT_Report.csv` or `SIT_Report.md` for detail per test case.
 """
@@ -76,6 +78,7 @@ Refer to `SIT_Report.csv` or `SIT_Report.md` for detail per test case.
 
 - Suite: ${suiteName}
 - Generated at: ${timestampNow()}
+- SIT Spreadsheet: ${SIT_SPREADSHEET_URL}
 
 | Executed At | Suite | Test Case | Status | Duration (ms) | Message |
 | --- | --- | --- | --- | --- | --- |
