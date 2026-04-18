@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify continue shopping returns to inventory page.</description>
+   <name>TC_ContinueShopping_From_Cart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c8af068c-f8d0-48d8-b276-c3df1f8fde9b</testCaseGuid>
+</TestCaseEntity>

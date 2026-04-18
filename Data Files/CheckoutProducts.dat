@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description>Checkout combinations using multiple products.</description>
+   <name>CheckoutProducts</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>3f6fdd37-f652-4c92-878f-40d7f7d334a4</dataFileGUID>
+   <dataSourceUrl></dataSourceUrl>
+   <driver>InternalData</driver>
+   <data>Sauce Labs Backpack</data>
+   <data>Sauce Labs Backpack|Sauce Labs Bike Light</data>
+   <data>Sauce Labs Bolt T-Shirt|Sauce Labs Onesie</data>
+   <data>Sauce Labs Fleece Jacket|Sauce Labs Backpack|Sauce Labs Bike Light</data>
+   <internalDataColumns>
+      <columnIndex>0</columnIndex>
+      <name>product_names</name>
+      <size>4</size>
+   </internalDataColumns>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName></sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

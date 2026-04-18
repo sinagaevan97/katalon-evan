@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify logged in user can log out from burger menu.</description>
+   <name>TC_Logout_After_Login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f8f9b1bd-2ef9-4f0b-8c49-4c9206902f22</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description>Negative login combinations for SauceDemo.</description>
+   <name>LoginNegativeData</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>6489d700-84c6-4e1b-92a0-0560eaa493f0</dataFileGUID>
+   <dataSourceUrl></dataSourceUrl>
+   <driver>InternalData</driver>
+   <data>invalid_username||secret_sauce||Username and password do not match any user in this service</data>
+   <data>standard_user||wrong_password||Username and password do not match any user in this service</data>
+   <data>&lt;blank&gt;||&lt;blank&gt;||Username is required</data>
+   <data>standard_user||&lt;blank&gt;||Password is required</data>
+   <data>&lt;blank&gt;||secret_sauce||Username is required</data>
+   <data>locked_out_user||secret_sauce||Sorry, this user has been locked out.</data>
+   <data> STANDARD_USER ||secret_sauce||Username and password do not match any user in this service</data>
+   <internalDataColumns>
+      <columnIndex>0</columnIndex>
+      <name>payload</name>
+      <size>7</size>
+   </internalDataColumns>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName></sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

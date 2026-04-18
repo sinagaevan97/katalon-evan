@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Checkout multiple products using data driven rows.</description>
+   <name>TC_Checkout_MultiProduct_DDT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b340836e-aec1-4f8c-95c3-73b71ab6a58d</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>343efdc4-8d71-4153-8220-230a42e40b44</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/CheckoutProducts</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>343efdc4-8d71-4153-8220-230a42e40b44</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>product_names</value>
+      <variableId>77d8f2d1-a8f8-45eb-a0e8-874390308056</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>77d8f2d1-a8f8-45eb-a0e8-874390308056</id>
+      <masked>false</masked>
+      <name>product_names</name>
+   </variable>
+</TestCaseEntity>

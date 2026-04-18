@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify product can be removed from cart page.</description>
+   <name>TC_RemoveProduct_From_Cart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2af1ddb4-4e40-4b2f-b6ff-d69b0193f005</testCaseGuid>
+</TestCaseEntity>

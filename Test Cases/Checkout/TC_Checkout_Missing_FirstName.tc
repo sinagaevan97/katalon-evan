@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify first name is required on checkout information.</description>
+   <name>TC_Checkout_Missing_FirstName</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eb7af472-365b-4202-bb8e-f15a31c567cf</testCaseGuid>
+</TestCaseEntity>

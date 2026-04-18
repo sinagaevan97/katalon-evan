@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify sort action does not reset cart badge count.</description>
+   <name>TC_Sort_HighToLow_CartBadge_Preserved</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e85da2f5-9280-4954-917d-5264c054d0b0</testCaseGuid>
+</TestCaseEntity>

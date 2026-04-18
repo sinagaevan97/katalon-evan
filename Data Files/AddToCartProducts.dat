@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description>Data driven products for add to cart scenarios.</description>
+   <name>AddToCartProducts</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>f11b683a-7434-401e-b779-ac54eddaf374</dataFileGUID>
+   <dataSourceUrl></dataSourceUrl>
+   <driver>InternalData</driver>
+   <data>Sauce Labs Backpack</data>
+   <data>Sauce Labs Backpack|Sauce Labs Bike Light</data>
+   <data>Sauce Labs Backpack|Sauce Labs Bolt T-Shirt|Sauce Labs Onesie</data>
+   <data>Sauce Labs Fleece Jacket|Sauce Labs Backpack|Sauce Labs Bike Light</data>
+   <data>Sauce Labs Backpack|Sauce Labs Bike Light|Sauce Labs Bolt T-Shirt|Sauce Labs Fleece Jacket|Sauce Labs Onesie</data>
+   <internalDataColumns>
+      <columnIndex>0</columnIndex>
+      <name>product_names</name>
+      <size>5</size>
+   </internalDataColumns>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName></sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

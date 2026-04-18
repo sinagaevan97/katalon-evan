@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify postal code is required on checkout information.</description>
+   <name>TC_Checkout_Missing_PostalCode</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2b2f3b77-4f9d-42c1-9120-d55ce8e63873</testCaseGuid>
+</TestCaseEntity>

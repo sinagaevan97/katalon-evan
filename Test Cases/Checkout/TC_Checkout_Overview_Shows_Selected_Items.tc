@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify selected items are displayed on checkout overview page.</description>
+   <name>TC_Checkout_Overview_Shows_Selected_Items</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>791605c5-f7df-42b0-9fa2-3a92a7f768d1</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify cancel from checkout information returns user to cart.</description>
+   <name>TC_Checkout_Cancel_From_Information</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3f157d5b-3580-489c-b132-d30d8fcfdb56</testCaseGuid>
+</TestCaseEntity>

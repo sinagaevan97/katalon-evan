@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify low to high sort remains applied after visiting product detail.</description>
+   <name>TC_Sort_LowToHigh_Persists_After_Detail</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ff8d070d-602d-4ad4-b8ef-d35ed9dc2b71</testCaseGuid>
+</TestCaseEntity>

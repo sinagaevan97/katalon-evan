@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify a single product can be added to cart.</description>
+   <name>TC_AddSingleProduct_And_VerifyCart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c43f4c4c-66fc-4ff0-b4ff-92e6f35ad526</testCaseGuid>
+</TestCaseEntity>

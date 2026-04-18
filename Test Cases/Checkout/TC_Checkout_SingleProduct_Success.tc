@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify checkout succeeds with one product.</description>
+   <name>TC_Checkout_SingleProduct_Success</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f87d6bd5-b78a-4744-979e-91bd9632d1a0</testCaseGuid>
+</TestCaseEntity>

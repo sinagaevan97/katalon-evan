@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify standard user can log in successfully.</description>
+   <name>TC_Login_Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b51d83f1-510a-4fd8-b8c4-a60553ac92dd</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Data driven add to cart using multiple product combinations.</description>
+   <name>TC_AddToCart_DDT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e676b632-0625-4a5e-9c28-999f845d820e</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>2726759f-f960-4e43-971c-b93a42f4644c</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/AddToCartProducts</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>2726759f-f960-4e43-971c-b93a42f4644c</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>product_names</value>
+      <variableId>10eb9b8b-9f26-4fef-a05a-242ae31c2ef2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>10eb9b8b-9f26-4fef-a05a-242ae31c2ef2</id>
+      <masked>false</masked>
+      <name>product_names</name>
+   </variable>
+</TestCaseEntity>

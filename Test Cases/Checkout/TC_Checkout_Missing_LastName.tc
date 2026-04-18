@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify last name is required on checkout information.</description>
+   <name>TC_Checkout_Missing_LastName</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d6ab21fe-6f90-4bf4-bde7-296fd3e9eb75</testCaseGuid>
+</TestCaseEntity>

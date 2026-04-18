@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify price sorting from low to high.</description>
+   <name>TC_Sort_LowToHigh</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b76880bd-99b3-406b-b6db-670adf100b43</testCaseGuid>
+</TestCaseEntity>

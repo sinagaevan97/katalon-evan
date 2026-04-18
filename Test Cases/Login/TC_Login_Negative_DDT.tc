@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Negative login scenarios using data driven test.</description>
+   <name>TC_Login_Negative_DDT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>afab89e0-fa14-4435-b50b-a4b95c34508e</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>02ce3b2a-9489-4ab3-ae1e-6050f35c756d</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/LoginNegativeData</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>02ce3b2a-9489-4ab3-ae1e-6050f35c756d</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>payload</value>
+      <variableId>8b2cc26b-46bc-4e33-9df0-92bf76fb4d80</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>8b2cc26b-46bc-4e33-9df0-92bf76fb4d80</id>
+      <masked>false</masked>
+      <name>payload</name>
+   </variable>
+</TestCaseEntity>
